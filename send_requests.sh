@@ -1,6 +1,6 @@
 #!/bin/bash
 
-INVOKE_URL=https://xxxxxxx.amazonaws.com
+INVOKE_URL=https://okcpke9u0c.execute-api.ap-southeast-1.amazonaws.com
 
 # add movies
 echo "> add movies"

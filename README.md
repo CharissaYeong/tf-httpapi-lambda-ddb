@@ -1,7 +1,7 @@
 # Commands to invoke api
 ```bash
 # Add movie
-INVOKE_URL=https://xxxxxxx.amazonaws.com
+INVOKE_URL=https://3qp88l4630.execute-api.ap-southeast-1.amazonaws.com
 curl \
   -X PUT \
   -H "Content-Type: application/json" \
